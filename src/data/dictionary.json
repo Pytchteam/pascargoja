@@ -1,0 +1,24 @@
+[
+  {
+    "term": "Bill of Lading (BOL)",
+    "definition": "A legal document between the shipper and carrier that details the type, quantity, and destination of the goods being carried.",
+    "whyItMatters": "It acts as a receipt for your shipment and a title of ownership. You need this to claim your cargo.",
+    "relatedSlug": "what-documents-do-i-need"
+  },
+  {
+    "term": "Consolidation",
+    "definition": "Combining multiple smaller shipments from different shippers into one large container to reduce costs.",
+    "whyItMatters": "This is how PAS Cargo JA keeps shipping affordable for smaller businesses and individuals.",
+    "relatedSlug": "shipping-from-china-first-time"
+  },
+  {
+    "term": "Customs Broker",
+    "definition": "A licensed professional who handles the technical paperwork and communication with Jamaica Customs to clear your goods.",
+    "whyItMatters": "PAS Cargo JA acts as your guide here, ensuring you don't have to navigate the complex customs talk alone."
+  },
+  {
+    "term": "LCL (Less than Container Load)",
+    "definition": "A shipment that does not fill an entire 20ft or 40ft container.",
+    "whyItMatters": "Perfect for barrels and smaller business shipments where you only pay for the space you use."
+  }
+]
